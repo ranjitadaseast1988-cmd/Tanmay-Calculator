@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple rounded-rect "calculator" glyph in the accent gold tone.
+         Replace with a final branded icon before publishing. -->
+    <path
+        android:fillColor="#7C9CFF"
+        android:pathData="M34,24 h40 a8,8 0 0 1 8,8 v44 a8,8 0 0 1 -8,8 h-40 a8,8 0 0 1 -8,-8 v-44 a8,8 0 0 1 8,-8 z" />
+    <path
+        android:fillColor="#03060F"
+        android:pathData="M40,34 h28 v12 h-28 z" />
+    <path
+        android:fillColor="#FFD37C"
+        android:pathData="M40,54 h6 v6 h-6 z M52,54 h6 v6 h-6 z M64,54 h6 v6 h-6 z
+                           M40,64 h6 v6 h-6 z M52,64 h6 v6 h-6 z M64,64 h6 v6 h-6 z" />
+</vector>
